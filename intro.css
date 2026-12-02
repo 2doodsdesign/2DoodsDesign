@@ -23,7 +23,7 @@
   left: max(calc(var(--gutter) - 1rem), env(safe-area-inset-left));
   border-color: transparent;
   background: transparent;
-  color: var(--on-dark);
+  color: #c4cdd7;
   font-size: .875rem;
   text-decoration-color: #8191a2;
   transform: none;
@@ -222,12 +222,12 @@
     transition: opacity 300ms ease-out 85ms, translate 385ms cubic-bezier(.25, .45, .35, 1) 85ms;
   }
 
-  .abertura-pendente .hero-art {
+  .abertura-pendente .hero-stage {
     opacity: 0;
     transition: opacity 215ms ease-out 510ms;
   }
 
-  .abertura--abrindo ~ #site :is(.hero-copy > .actions, .hero-art) {
+  .abertura--abrindo ~ #site :is(.hero-copy > .actions, .hero-stage) {
     opacity: 1;
   }
 

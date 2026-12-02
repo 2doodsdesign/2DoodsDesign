@@ -1,7 +1,7 @@
 (() => {
   const root = document.documentElement;
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const sessionKey = '2doods.abertura.cartaz';
+  const sessionKey = '2doods.abertura.cartaz-restaurado';
   let alreadyShown = false;
 
   try {
